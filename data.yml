@@ -1,0 +1,5 @@
+train: C:/Users/satya/Downloads/deep-anpr-master/deep-anpr-master/test
+val: C:/Users/satya/Downloads/deep-anpr-master/deep-anpr-master/test
+
+nc: 1
+names: ['plate']
